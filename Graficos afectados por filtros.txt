@@ -1,0 +1,19 @@
+Graficos afectados por filtros:
+
+Oferta programada, Cursos Efectivamente dicatos, Tasa de ejecución, Tasa de aprobación, Ingresos por area:
+Semestre
+Año
+Mes
+Area
+Tipo
+Modalidad
+
+Matricula por programa, tasa de aprobación (debes calcular la tasa de aprobación desde la matricula), perfil del participante:
+Todos los anteriores +
+Sexo
+Rango de edad
+
+Recomendaciones: cambiar ingresos por área por ingresos por: (área/tipo/modalidad.)
+Quizas dejar el apartado (dentro de la misma pagina) que si es afectado por filtros de rango de edad, sexo en otro donde tengan tmb los filtros de sexo, región, sector, escolaridad, edad, genero, tipo participante, asi solo dejamos los globales en la barra lateral.
+
+Quitar base nominal de participantes. hacer dos graficos:participantes únicos y participantes recurrentes respecto al total de participantes únicos. Quizas hacerlos histogramas de personas. 
